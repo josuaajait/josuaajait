@@ -1,11 +1,19 @@
-<img src="./terminal.svg" width="100%" alt="@josuaajait: IT student at Institut Teknologi Del, Laravel backend and Python testing. Critic Agent test run going from 13/14 to 14/14 after one revision.">
+<img src="./header.svg" width="100%" alt="Hi, I'm Josua Roganda. Backend developer working with Laravel and Go. I test AI-generated code. Open to internships.">
 
-I'm Josua, an Information Technology student at Institut Teknologi Del in Indonesia. I build backend systems with Laravel and Go, and test them with Python.
-Right now I'm working on tools that check AI-generated backend code and send failing tests back to the model so it can revise its output.
+<p align="center">
+I'm an <b>Information Technology student</b> at <b>Institut Teknologi Del</b>, Indonesia.<br>
+I build backend systems with Laravel and Go, and tools that catch mistakes in AI-generated code.
+</p>
 
-**Open to backend and full-stack internships.** [Connect on LinkedIn →](https://www.linkedin.com/in/mikhael-josua-roganda/)
+<p align="center">
+<a href="https://www.linkedin.com/in/mikhael-josua-roganda/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge"></a>
+</p>
 
-## `~/projects`
+<h2 align="center">What I'm building</h2>
+
+My final-year project makes a language model fix its own Laravel code. This is a real run:
+
+<a href="https://github.com/josuaajait/tugas_akhir_kel_3"><img src="./critic-loop.svg" width="100%" alt="Critic Agent run: 13 of 14 tests pass, the failure goes back to the model, then 14 of 14 pass."></a>
 
 <table>
 <tr>
@@ -56,7 +64,7 @@ Right now I'm working on tools that check AI-generated backend code and send fai
 
 Also: [face-mask detection](https://github.com/josuaajait/project-iot-face-mask-detection) with TensorFlow and a Laravel dashboard, and a [promo-code microservice](https://github.com/josuaajait/caldera-promo-microservice) for a resort booking system.
 
-## `$ cat experience.log`
+<h2 align="center">Experience</h2>
 
 **Research Assistant, Institut Teknologi Del**<br>
 Worked on an educational game built around local culture, from user requirements to development:
@@ -67,7 +75,7 @@ Worked on an educational game built around local culture, from user requirements
 
 `Go` `PostgreSQL` `WebSocket` `React` `TypeScript` `Unity`
 
-## `$ ls certifications/`
+<h2 align="center">Certifications</h2>
 
 | Certification | Issuer | Valid until |
 | --- | --- | --- |
@@ -76,32 +84,30 @@ Worked on an educational game built around local culture, from user requirements
 
 Also took part in Hackfest Hackathon: Build to Billions 2025 at Universitas Ciputra Surabaya.
 
-## `$ cat stack.txt`
+<h2 align="center">Tech stack</h2>
 
-**Backend**<br>
-<img alt="PHP" src="https://img.shields.io/badge/PHP-0d2417?style=flat-square&amp;logo=php&amp;logoColor=5fe08a">
-<img alt="Laravel" src="https://img.shields.io/badge/Laravel-0d2417?style=flat-square&amp;logo=laravel&amp;logoColor=5fe08a">
-<img alt="Go" src="https://img.shields.io/badge/Go-0d2417?style=flat-square&amp;logo=go&amp;logoColor=5fe08a">
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-0d2417?style=flat-square&amp;logo=mysql&amp;logoColor=5fe08a">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0d2417?style=flat-square&amp;logo=postgresql&amp;logoColor=5fe08a">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-0d2417?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5fe08a">
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-0d2417?style=flat-square&amp;logo=sqlite&amp;logoColor=5fe08a">
+<p align="center">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=fff">
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=fff">
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=fff">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=fff">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=fff">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=fff">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=fff">
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=fff">
+<br>
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=fff">
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=fff">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=fff">
+<img alt="Unity" src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&amp;logo=unity&amp;logoColor=fff">
+<br>
+<img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=fff">
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=fff">
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-222222?style=for-the-badge&amp;logo=ollama&amp;logoColor=fff">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=fff">
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=fff">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=000">
+</p>
 
-**Testing and AI**<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-0d2417?style=flat-square&amp;logo=python&amp;logoColor=5fe08a">
-<img alt="pytest" src="https://img.shields.io/badge/pytest-0d2417?style=flat-square&amp;logo=pytest&amp;logoColor=5fe08a">
-<img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-0d2417?style=flat-square&amp;logo=php&amp;logoColor=5fe08a">
-<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-0d2417?style=flat-square&amp;logo=tensorflow&amp;logoColor=5fe08a">
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-0d2417?style=flat-square&amp;logo=ollama&amp;logoColor=5fe08a">
-
-**Frontend and mobile**<br>
-<img alt="React" src="https://img.shields.io/badge/React-0d2417?style=flat-square&amp;logo=react&amp;logoColor=5fe08a">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d2417?style=flat-square&amp;logo=typescript&amp;logoColor=5fe08a">
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0d2417?style=flat-square&amp;logo=flutter&amp;logoColor=5fe08a">
-<img alt="Dart" src="https://img.shields.io/badge/Dart-0d2417?style=flat-square&amp;logo=dart&amp;logoColor=5fe08a">
-<img alt="Unity" src="https://img.shields.io/badge/Unity-0d2417?style=flat-square&amp;logo=unity&amp;logoColor=5fe08a">
-
-**Tools**<br>
-<img alt="Docker" src="https://img.shields.io/badge/Docker-0d2417?style=flat-square&amp;logo=docker&amp;logoColor=5fe08a">
-<img alt="Git" src="https://img.shields.io/badge/Git-0d2417?style=flat-square&amp;logo=git&amp;logoColor=5fe08a">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-0d2417?style=flat-square&amp;logo=linux&amp;logoColor=5fe08a">
+<img src="./footer.svg" width="100%" alt="">
